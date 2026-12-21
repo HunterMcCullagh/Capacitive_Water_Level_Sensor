@@ -15,3 +15,4 @@ The base module utilizes a Wien Bridge Oscillator circuit to create a sine wave,
 
 See Base_Design_V2_Spice_Design.asc for further details of the circuit and how it performs with respect to the different water level cases.
 
+<img width="1326" height="862" alt="image" src="https://github.com/user-attachments/assets/cb7e4861-c4ea-4e86-80c3-91d9075b9106" />
